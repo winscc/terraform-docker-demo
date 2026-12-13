@@ -198,3 +198,21 @@ required_providers {
 
 避免 Terraform 在子模块中回退到已归档的 `hashicorp/docker`。
 
+---
+
+## 测试
+
+项目包含 `demo.tftest.hcl`，断言两个服务的 URL 与预期一致：
+
+```bash
+terraform test
+```
+
+预期输出：
+
+```text
+Success! 1 passed, 0 failed.
+```
+
+测试会自动 `apply`、断言、再 `destroy`，不留下残留资源。
+
