@@ -24,7 +24,7 @@ module "web_service_1" {
   container_name = "web-1-${var.environment}"
   network_id     = module.web_network.network_id
   external_port  = 8081
-  index_content  = "<h1>Service 1 - from module!</h1>"
+  index_content  = "<h1>Service 1 - UPDATED!</h1>"
   environment    = var.environment
 }
 
